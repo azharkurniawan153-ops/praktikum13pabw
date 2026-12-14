@@ -1,0 +1,2 @@
+import { Entity,PrimaryGeneratedColumn,Column,CreateDateColumn,OneToMany } from 'typeorm'; import { Loan } from './loan.entity';
+@Entity('users') export class User { @PrimaryGeneratedColumn() id:number; @Column({length:255}) name:string; @Column({unique:true,length:255}) email:string; @Column({select:false}) password:string; @CreateDateColumn() created_at:Date; @OneToMany(()=>Loan,l=>l.user) loans:Loan[]; }

@@ -1,0 +1,1 @@
+import {IsInt,IsNotEmpty,IsString,Max,MaxLength,Min,MinLength} from 'class-validator';export class CreateBookDto{@IsString()@IsNotEmpty()@MaxLength(200)judul:string;@IsString()@IsNotEmpty()@MaxLength(150)penulis:string;@IsString()@IsNotEmpty()@MaxLength(150)penerbit:string;@IsInt()@Min(1000)@Max(9999)tahun_terbit:number;@IsInt()@Min(0)stok:number;}

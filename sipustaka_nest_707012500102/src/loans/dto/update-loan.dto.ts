@@ -1,0 +1,1 @@
+import {IsDateString,IsIn,IsOptional} from 'class-validator';export class UpdateLoanDto{@IsOptional()@IsDateString()tanggal_pinjam?:string;@IsOptional()@IsDateString()tanggal_kembali?:string|null;@IsOptional()@IsIn(['Dipinjam','Dikembalikan'],{message:'Status harus "Dipinjam" atau "Dikembalikan".'})status?:string;}

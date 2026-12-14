@@ -1,0 +1,2 @@
+import {Module} from '@nestjs/common';import {TypeOrmModule} from '@nestjs/typeorm';import {Book} from '../entities/book.entity';import {Loan} from '../entities/loan.entity';import {BooksController} from './books.controller';import {BooksService} from './books.service';import {UsersModule} from '../users/users.module';import {AuthModule} from '../auth/auth.module';
+@Module({imports:[TypeOrmModule.forFeature([Book,Loan]),UsersModule,AuthModule],controllers:[BooksController],providers:[BooksService]})export class BooksModule{}
